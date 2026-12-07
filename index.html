@@ -246,7 +246,7 @@ footer{margin-top:34px;padding:26px 0 30px;border-top:1px solid var(--line);back
   .grid{grid-template-columns:repeat(2,1fr)}
   .features{grid-template-columns:repeat(3,1fr)}
   .foot-grid{flex-direction:row;justify-content:space-between;align-items:flex-start}
-  .drawer{inset-inline:auto;inset-inline-end:0;width:420px;border-radius:24px 0 0 0;bottom:0;top:0;transform:translateX(102%)}
+  .drawer{left:auto;right:0;width:420px;border-radius:24px 0 0 0;bottom:0;top:0;transform:translateX(102%)}
   .drawer.open{transform:none}
   .cartbar{inset-inline:auto;inset-inline-end:20px;bottom:20px;padding-inline:22px}
 }
@@ -269,7 +269,7 @@ footer{margin-top:34px;padding:26px 0 30px;border-top:1px solid var(--line);back
 </header>
 
 <section class="hero">
-  <div class="hero-bg" style="background-image:url('hero.jpg')"></div>
+  <div class="hero-bg" data-hero="hero"></div>
   <div class="hero-inner">
     <div class="eyebrow"><span class="dot"></span> مفتوح دلوقتي · 11 صباحاً - 4 الفجر</div>
     <h1>كريب وبيتزا <em>على مزاجك</em></h1>
@@ -577,6 +577,6 @@ render();
 <script src="imgdata1.js"></script>
 <script src="imgdata2.js"></script>
 <script src="imgdata3.js"></script>
-<script>document.querySelectorAll("[data-img]").forEach(function(e){var k=e.getAttribute("data-img");if(window.IMGDATA&&IMGDATA[k])e.src=IMGDATA[k];});</script>
+<script>document.querySelectorAll("[data-img]").forEach(function(e){var k=e.getAttribute("data-img");if(window.IMGDATA&&IMGDATA[k])e.src=IMGDATA[k];});document.querySelectorAll("[data-hero]").forEach(function(e){var k=e.getAttribute("data-hero");if(window.IMGDATA&&IMGDATA[k])e.style.backgroundImage="url("+IMGDATA[k]+")";});</script>
 </body>
 </html>
