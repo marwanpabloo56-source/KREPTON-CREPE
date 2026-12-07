@@ -1,3 +1,4 @@
+
 :root{
   --bg:#08080A; --bg2:#0E0E12; --panel:#131318; --line:rgba(255,255,255,.085);
   --text:#F5F3EF; --muted:#9A9AA5; --accent:#FF3D6E; --accent2:#FF8A5B;
@@ -310,7 +311,8 @@ footer{margin-top:34px;border-top:1px solid var(--line);background:linear-gradie
   .rev-grid{grid-template-columns:repeat(3,1fr)}
   .loc-grid{grid-template-columns:1fr 1.15fr}
   .foot-in{grid-template-columns:1.3fr 1fr 1fr}
-  .drawer{inset-inline-start:auto;width:430px;border-radius:26px 0 0 0;top:0;transform:translateX(102%)}
+  .drawer{inset-inline:auto;inset-inline-end:0;width:430px;top:0;bottom:0;max-height:none;
+    border-radius:0 26px 26px 0;transform:translateX(-102%)}
   .drawer.open{transform:none}
   .cartbar{inset-inline:auto;inset-inline-end:20px;bottom:20px;padding-inline:24px}
 }
